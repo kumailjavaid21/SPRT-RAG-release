@@ -137,20 +137,6 @@ author to fill in after checking the submitted PDF.
 | `data/results/table4_temp0.csv` | "Table IV - temp=0 harm accounting; E[N]='>N_max' indicates threshold saturation." | **TODO: confirm against submitted PDF** | 4 rows: (score_fn, eps=0.10, sprt_E_N, sprt_harm, threshold_E_N, threshold_harm) |
 | `data/results/table5_temp0.csv` | "Table V - cross-family stratification under temp=0 regime." | **TODO: confirm against submitted PDF** | 12 rows: (score_fn, family, n_adv_chunks_temp0, mu0, sigma0, mu1, sigma1, detect_rate_eps_010) |
 
-## Citation
-
-```bibtex
-@article{javaid_cui_sprt_bimodal_TODO,
-  title   = {Sequential Detection of RAG Corpus Poisoning with Drift-Calibrated Bimodal Likelihood Ratios},
-  author  = {Javaid, Kumail and Cui, TODO},
-  journal = {IEEE Transactions on Information Forensics and Security},
-  year    = {TODO},
-  volume  = {TODO},
-  number  = {TODO},
-  pages   = {TODO},
-  note    = {Submission; fill in publication details after acceptance}
-}
-```
 
 ## License
 
