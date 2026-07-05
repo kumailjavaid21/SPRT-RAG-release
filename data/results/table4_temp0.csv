@@ -1,0 +1,6 @@
+# Table IV — temp=0 harm accounting; E[N]='>N_max' indicates threshold saturation.
+score_fn,eps,sprt_E_N,sprt_harm,threshold_E_N,threshold_harm
+s_kw,0.1,40.086,1.418,36.708,1.31
+s_ppl,0.1,30.154,1.112,361.94,12.864
+s_emb,0.1,68.226,2.334,>N_max,1763.404
+s_len,0.1,14.182,0.51,330.828,11.706

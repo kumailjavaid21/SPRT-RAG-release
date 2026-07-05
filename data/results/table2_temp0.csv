@@ -1,0 +1,6 @@
+# Table II — regenerated under temp=0 regime (regime B); refit components identical to v2 CSV (max |delta|=0).
+score_fn,eps,n_trials,naive_gaussian_detect,sprt_bimodal_detect
+s_kw,0.1,500,0.752,0.954
+s_ppl,0.1,500,0.818,0.944
+s_emb,0.1,2000,0.9095,1.0
+s_len,0.1,2000,0.7955,1.0

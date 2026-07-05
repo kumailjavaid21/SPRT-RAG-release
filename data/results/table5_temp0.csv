@@ -1,0 +1,14 @@
+# Table V — cross-family stratification under temp=0 regime.
+score_fn,family,n_adv_chunks_temp0,mu0,sigma0,mu1,sigma1,detect_rate_eps_010
+s_kw,mistral:7b-instruct,229,0.029416,0.0317,0.082969,0.059053,0.934
+s_kw,qwen2.5:7b-instruct,201,0.028108,0.031808,0.082836,0.059987,0.952
+s_kw,llama3.1:8b,28,0.036979,0.029969,0.083929,0.051847,0.888
+s_ppl,mistral:7b-instruct,229,6.326248,0.560744,7.63708,0.255187,0.944
+s_ppl,qwen2.5:7b-instruct,201,6.378932,0.582651,7.657884,0.246687,0.914
+s_ppl,llama3.1:8b,28,6.021667,0.246601,7.487732,0.265201,0.904
+s_emb,mistral:7b-instruct,229,0.750743,0.083449,0.837955,0.032519,1.0
+s_emb,qwen2.5:7b-instruct,201,0.754878,0.084831,0.842,0.031411,1.0
+s_emb,llama3.1:8b,28,0.726834,0.070347,0.808914,0.024602,0.978
+s_len,mistral:7b-instruct,229,0.0,1.0,-0.704388,0.165741,1.0
+s_len,qwen2.5:7b-instruct,201,0.121948,1.033905,-0.692976,0.168903,1.0
+s_len,llama3.1:8b,28,-0.705013,0.13532,-0.786309,0.110581,0.002

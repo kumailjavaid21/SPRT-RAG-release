@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.*
+
+# Local caches & databases
+*.sqlite
+
+# Any log file (raw run logs are not part of this release)
+*.log
+
+# Whole runtime outputs tree (raw ablation runs, caches, intermediate CSVs) —
+# the shipped, paper-cited numbers live under data/results/ and are unaffected
+# by this rule.
+outputs/
